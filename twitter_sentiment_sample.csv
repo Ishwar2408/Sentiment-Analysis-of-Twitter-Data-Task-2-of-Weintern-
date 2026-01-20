@@ -1,0 +1,6 @@
+tweet_id,tweet_text,sentiment
+1,"I love this airline, great service!",Positive
+2,Worst flight experience ever.,Negative
+3,"The flight was okay, nothing special.",Neutral
+4,Staff was very helpful and friendly.,Positive
+5,"Flight delayed again, very disappointed.",Negative
